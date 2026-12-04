@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm LuckyPenguin15 🐧
 
-<!--
-**LuckyPenguin15/LuckyPenguin15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student who likes building things, from Java data structures to sensor-powered hardware.
 
-Here are some ideas to get you started:
+## 🎁 My year on GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![My GitHub Wrapped](./wrapped.svg)](https://github.com/LuckyPenguin15/github-wrapped-card)
+
+<sub>Made with [github-wrapped-card](https://github.com/LuckyPenguin15/github-wrapped-card), my GitHub Action that gives your profile a Spotify Wrapped-style card. Updates daily.</sub>
+
+## 🛠️ Projects
+
+- **[github-wrapped-card](https://github.com/LuckyPenguin15/github-wrapped-card)**: a GitHub Action that turns your year of commits into an animated profile card
