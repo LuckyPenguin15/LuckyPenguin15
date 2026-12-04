@@ -13,11 +13,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: LuckyPenguin15/github-wrapped-card@v1
+      - uses: LuckyPenguin15/github-wrapped-card@v2
         with:
           username: ${{ github.repository_owner }}
           token: ${{ secrets.GITHUB_TOKEN }}
-          theme: penguin
+          theme: dark
       - name: Commit card
         run: |
           git config user.name "github-actions[bot]"
